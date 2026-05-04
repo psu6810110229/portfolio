@@ -1,0 +1,63 @@
+{
+  "nav": {
+    "projects": "Projects",
+    "about": "About",
+    "skills": "Skills",
+    "contact": "Contact"
+  },
+  "hero": {
+    "greeting": "Hi, I'm",
+    "name": "Patcharapon Matsuden",
+    "nickname": "(Fran)",
+    "role": "Frontend Developer · UI/UX Designer · Project Manager",
+    "tagline": "I build things that feel right, not just look right.",
+    "cta": "See my work",
+    "github": "GitHub"
+  },
+  "projects": {
+    "title": "Projects",
+    "subtitle": "Things I've built so far",
+    "role": "Role",
+    "stack": "Stack",
+    "viewCode": "Code",
+    "viewDemo": "Demo",
+    "team": "Team",
+    "pair": "Pair",
+    "solo": "Solo",
+    "live": "Live",
+    "archived": "Archived",
+    "inProgress": "In Progress"
+  },
+  "about": {
+    "title": "About",
+    "p1": "I'm a first-year Computer Engineering student at Prince of Songkhla University. I care about designing and building UIs that are both easy to use and honest to the user.",
+    "p2": "I think of software development like product design — the small details make the entire experience. I'm still learning, and I'm intentional about what I build.",
+    "university": "Computer Engineering · Prince of Songkhla University",
+    "year": "Year 1 · Class of 2028"
+  },
+  "skills": {
+    "title": "Skills",
+    "frontend": "Frontend",
+    "backend": "Backend",
+    "design": "Design",
+    "tools": "Tools"
+  },
+  "contact": {
+    "title": "Contact",
+    "subtitle": "Open to any opportunities",
+    "email": "Send an email",
+    "github": "GitHub"
+  },
+  "welcome": {
+    "title": "Welcome",
+    "subtitle": "Pick a theme before we start",
+    "light": "Light",
+    "dark": "Dark",
+    "langTitle": "Choose a language",
+    "continue": "Enter site"
+  },
+  "footer": {
+    "built": "Built with Next.js · Designed by Fran",
+    "copy": "© 2026 Patcharapon Matsuden"
+  }
+}
