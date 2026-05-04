@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+/* ── Design tokens ── */
+:root {
+  --brand:         #B5733D;
+  --brand-light:   #CC8F5A;
+  --brand-dark:    #8F5728;
+
+  --bg:            #FAF8F5;
+  --bg-surface:    #F2EDE5;
+  --text:          #1C1510;
+  --text-muted:    #7A6456;
+  --border:        #E0D5C8;
+}
+
+.dark {
+  --bg:            #131110;
+  --bg-surface:    #1D1915;
+  --text:          #EDE8E2;
+  --text-muted:    #A08070;
+  --border:        #2C2520;
+}
+
+@theme inline {
+  --color-brand:        var(--brand);
+  --color-brand-light:  var(--brand-light);
+  --color-brand-dark:   var(--brand-dark);
+  --color-bg:           var(--bg);
+  --color-surface:      var(--bg-surface);
+  --color-text:         var(--text);
+  --color-muted:        var(--text-muted);
+  --color-border:       var(--border);
+  --font-sans:          var(--font-sarabun);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: var(--font-sarabun), system-ui, sans-serif;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+::selection {
+  background-color: var(--brand);
+  color: #fff;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: var(--border); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: var(--brand); }
